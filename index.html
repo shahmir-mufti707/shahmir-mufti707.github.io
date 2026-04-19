@@ -3,444 +3,272 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahmir Faheem Mufti</title>
+  <title>Shahmir Faheem Mufti | AI/ML Engineer & Full Stack Developer</title>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --accent: #1a1a2e;
-      --accent-light: #16213e;
-      --highlight: #0f3460;
-      --teal: #0d7377;
-      --teal-light: #e0f4f4;
-      --text: #1a1a1a;
-      --muted: #555;
-      --border: #d8d8d8;
-      --bg: #fafafa;
-      --card-bg: #fff;
-    }
-
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      font-size: 15px;
-    }
-
-    a { color: var(--teal); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* ── Header ── */
-    header {
-      background: var(--accent);
-      color: #fff;
-      padding: 3.5rem 2rem 3rem;
-      text-align: center;
-    }
-    header h1 {
-      font-size: 2.4rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 0.4rem;
-    }
-    header .tagline {
-      font-size: 1rem;
-      color: #a8b4c8;
-      letter-spacing: 0.04em;
-      margin-bottom: 1.2rem;
-    }
-    .contact-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.6rem 1.4rem;
-      font-size: 0.875rem;
-    }
-    .contact-links a {
-      color: #7ec8e3;
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-    .contact-links a:hover { color: #fff; text-decoration: none; }
-
-    /* ── Layout ── */
-    .container {
+      font-family: Georgia, 'Times New Roman', serif;
       max-width: 860px;
       margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
+      padding: 40px 30px 60px;
+      color: #111;
+      background: #fff;
+      font-size: 16px;
+      line-height: 1.6;
     }
 
-    /* ── Section ── */
-    section { margin-bottom: 2.8rem; }
-
-    .section-title {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--teal);
-      border-bottom: 2px solid var(--teal-light);
-      padding-bottom: 0.4rem;
-      margin-bottom: 1.4rem;
-    }
-
-    /* ── Entry (experience / education) ── */
-    .entry { margin-bottom: 1.6rem; }
-    .entry-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.2rem;
-    }
-    .entry-title {
-      font-weight: 600;
-      font-size: 1rem;
-      color: var(--text);
-    }
-    .entry-date {
-      font-size: 0.8rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .entry-sub {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 0.55rem;
-    }
-    .entry ul {
-      padding-left: 1.3rem;
-      font-size: 0.9rem;
-      color: #333;
-    }
-    .entry ul li { margin-bottom: 0.3rem; }
-
-    /* ── Project cards ── */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(370px, 1fr));
-      gap: 1.1rem;
-    }
-    .project-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.2rem 1.3rem;
-      transition: box-shadow 0.18s;
-    }
-    .project-card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
-    .project-card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.5rem;
-      margin-bottom: 0.3rem;
-    }
-    .project-card h3 { font-size: 0.97rem; font-weight: 600; }
-    .project-card .date { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
-    .project-card p { font-size: 0.87rem; color: #444; margin-bottom: 0.55rem; }
-    .project-card ul {
-      padding-left: 1.2rem;
-      font-size: 0.85rem;
-      color: #444;
-    }
-    .project-card ul li { margin-bottom: 0.25rem; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.8rem; }
-    .tag {
-      background: var(--teal-light);
-      color: var(--teal);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 9px;
-      border-radius: 20px;
-    }
-
-    /* ── Skills ── */
-    .skills-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    .skills-table tr { border-bottom: 1px solid var(--border); }
-    .skills-table tr:last-child { border-bottom: none; }
-    .skills-table td { padding: 0.55rem 0.4rem; vertical-align: top; }
-    .skills-table td:first-child {
-      font-weight: 600;
-      color: var(--muted);
-      font-size: 0.8rem;
+    h1 {
+      font-size: 2rem;
+      font-weight: bold;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      width: 160px;
-      white-space: nowrap;
+      margin-bottom: 4px;
     }
-    .skill-pills { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-    .pill {
-      background: #f0f0f0;
+
+    h2.subtitle {
+      font-size: 1rem;
+      font-weight: normal;
+      font-style: italic;
+      color: #444;
+      margin: 0 0 12px;
+    }
+
+    .contact-line {
+      font-size: 0.9rem;
       color: #333;
-      border-radius: 4px;
-      font-size: 0.8rem;
-      padding: 2px 8px;
+      margin-bottom: 6px;
     }
 
-    /* ── About ── */
-    .about-text { font-size: 0.95rem; color: #333; max-width: 680px; }
+    .contact-line a {
+      color: #111;
+    }
 
-    /* ── Footer ── */
+    hr {
+      border: none;
+      border-top: 1px solid #999;
+      margin: 24px 0 20px;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 4px;
+      margin: 28px 0 14px;
+    }
+
+    h4 {
+      font-size: 1rem;
+      font-weight: bold;
+      margin: 16px 0 2px;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: #555;
+      margin: 0 0 2px;
+    }
+
+    .meta-date {
+      font-size: 0.88rem;
+      color: #555;
+    }
+
+    p {
+      margin: 4px 0 8px;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 6px 0 10px 0;
+      padding-left: 1.4em;
+    }
+
+    ul li {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    a {
+      color: #1a0dab;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .skills-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .skills-list li {
+      margin-bottom: 5px;
+      font-size: 0.95rem;
+    }
+
+    .skills-list li strong {
+      font-weight: bold;
+    }
+
     footer {
+      margin-top: 48px;
+      font-size: 0.82rem;
+      color: #777;
+      border-top: 1px solid #ddd;
+      padding-top: 12px;
       text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      padding: 1.5rem;
     }
 
-    @media (max-width: 600px) {
-      header h1 { font-size: 1.6rem; }
-      .projects-grid { grid-template-columns: 1fr; }
-      .skills-table td:first-child { width: 110px; }
-    }
+    footer a { color: #555; }
   </style>
 </head>
 <body>
 
-<header>
   <h1>Shahmir Faheem Mufti</h1>
-  <p class="tagline">AI / ML Engineer &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; LUMS Computer Science</p>
-  <div class="contact-links">
-    <a href="mailto:shahmirmufti707@gmail.com">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-      shahmirmufti707@gmail.com
-    </a>
-    <a href="https://www.linkedin.com/in/shahmirmufti/" target="_blank">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-      linkedin.com/in/shahmirmufti
-    </a>
-    <a href="tel:+923334713464">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6 19.79 19.79 0 0 1 1.6 5a2 2 0 0 1 1.99-2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      +92 333 4713464
-    </a>
-    <span style="color:#a8b4c8">Lahore, Pakistan</span>
+  <h2 class="subtitle">AI/ML Engineer &amp; Full Stack Developer</h2>
+
+  <div class="contact-line">
+    Email: <a href="mailto:shahmirmufti707@gmail.com">shahmirmufti707@gmail.com</a>
   </div>
-</header>
+  <div class="contact-line">
+    LinkedIn: <a href="https://www.linkedin.com/in/shahmirmufti/" target="_blank">linkedin.com/in/shahmirmufti</a>
+    &nbsp;|&nbsp;
+    Phone: +92 333 4713464
+    &nbsp;|&nbsp;
+    Lahore, Pakistan
+  </div>
 
-<div class="container">
+  <hr>
 
-  <!-- About -->
-  <section>
-    <h2 class="section-title">About</h2>
-    <p class="about-text">
-      Computer Science student at LUMS specialising in AI/ML, with hands-on experience in deep learning,
-      NLP, and generative AI. I build end-to-end intelligent systems — from fine-tuned language models and
-      graph-based RAG pipelines to full-stack MERN applications. Seeking opportunities in AI/ML engineering,
-      software development, or data science.
-    </p>
-  </section>
+  <h3>About Me</h3>
+  <p>
+    I am an AI/ML Engineer and Full Stack Developer with hands-on experience in deep learning, NLP, and generative AI.
+    I build end-to-end intelligent systems — from fine-tuned language models and graph-based RAG pipelines to full-stack
+    MERN applications. I have a proven ability to deliver accurate, production-ready AI solutions and am seeking
+    opportunities in AI/ML engineering, software development, or data science.
+  </p>
 
-  <!-- Education -->
-  <section>
-    <h2 class="section-title">Education</h2>
+  <h3>Projects</h3>
 
-    <div class="entry">
-      <div class="entry-header">
-        <span class="entry-title">Lahore University of Management Sciences (LUMS)</span>
-        <span class="entry-date">Sept 2022 – Present</span>
-      </div>
-      <div class="entry-sub">BS Computer Science</div>
-    </div>
+  <h4>AI Chatbot on Pakistan's Legal System (MERN + FastAPI + Neo4j)</h4>
+  <div class="meta"><strong>Senior Year Project</strong></div>
+  <div class="meta-date">Sept 2025–Present</div>
+  <div style="margin: 4px 0 6px;">
+    <a href="https://waqeelailegalchatbot.vercel.app/chat/69304c2347752d8600224cea" target="_blank">waqeelailegalchatbot.vercel.app</a>
+  </div>
+  <p>
+    Addressing the challenge of accessing Pakistan's complex legal framework by building an intelligent platform
+    that helps users find relevant laws and case precedents without requiring legal expertise.
+  </p>
+  <ul>
+    <li>Implemented Retrieval-Augmented Generation (RAG) using LangGraph and Neo4j graph database to create a context-aware system that distinguishes between statutes and case law, delivering accurate legal reasoning and citations.</li>
+    <li>Integrated STRIDE threat modelling and SonarQube for continuous vulnerability detection to ensure data protection and regulatory compliance across the FastAPI backend and MERN interface.</li>
+  </ul>
 
-    <div class="entry">
-      <div class="entry-header">
-        <span class="entry-title">Beaconhouse School System</span>
-        <span class="entry-date">Aug 2017 – June 2022</span>
-      </div>
-      <div class="entry-sub">A-Level — 3A* 1a (AS) &nbsp;|&nbsp; O-Level — 6A* 2A</div>
-      <ul>
-        <li>100% Merit Scholarship and Gold Medals</li>
-      </ul>
-    </div>
-  </section>
+  <h4>MediBot — Intelligent Medical Chatbot</h4>
+  <div class="meta"><strong>Developer</strong></div>
+  <div class="meta-date">Sept 2025–Dec 2025</div>
+  <p>
+    Combatted online medical misinformation by building a Graph-RAG chatbot using Neo4j and fine-tuned BERT,
+    ensuring responses are grounded in verified clinical data.
+  </p>
+  <ul>
+    <li>Achieved 91% diagnostic accuracy by engineering a hybrid retrieval pipeline (Dense Vector + TF-IDF) and utilising a Teacher-Student training approach for robust query answering.</li>
+  </ul>
 
-  <!-- Experience -->
-  <section>
-    <h2 class="section-title">Experience</h2>
+  <h4>LUMS Marketplace Application (UniTrade LUMS)</h4>
+  <div class="meta"><strong>Developer (Team of 5)</strong></div>
+  <div class="meta-date">Jan 2025–May 2025</div>
+  <div style="margin: 4px 0 6px;">
+    <a href="https://group-4-nu.vercel.app" target="_blank">group-4-nu.vercel.app</a>
+    &nbsp;|&nbsp;
+    <a href="https://www.youtube.com/watch?v=zedYnsa0biA" target="_blank">Demo Video</a>
+  </div>
+  <p>
+    Created a peer-to-peer marketplace platform connecting LUMS students and faculty for buying and selling goods.
+  </p>
+  <ul>
+    <li>Integrated computer vision and NLP models to automatically generate product descriptions from uploaded images and titles, reducing listing creation friction.</li>
+    <li>Deployed the full-stack MERN application on Vercel with real-time WebSocket chat and comprehensive testing.</li>
+  </ul>
 
-    <div class="entry">
-      <div class="entry-header">
-        <span class="entry-title">LUMS — Teaching Assistant, Calculus I</span>
-        <span class="entry-date">Sept 2025 – Dec 2025</span>
-      </div>
-      <ul>
-        <li>Supported 400 students through weekly office hours, clarifying complex calculus concepts and providing personalised academic guidance.</li>
-        <li>Designed and refined problem sets; contributed to a 30% improvement in average exam scores over the semester.</li>
-      </ul>
-    </div>
+  <h4>Flight Route Risk Model and Crash Cause Prediction</h4>
+  <div class="meta"><strong>Researcher &amp; Developer</strong></div>
+  <div class="meta-date">Jan 2025–May 2025</div>
+  <ul>
+    <li>Developed a dual-model safety system using Linear Regression to quantify route risk (0–1 scale) and Logistic Regression for multi-label crash cause classification (AUC &gt; 0.94 for all categories).</li>
+    <li>Engineered a risk scoring algorithm weighting fatality rates and crash frequency, while utilising TF-IDF and bi-grams to detect accident causes with high precision.</li>
+  </ul>
 
-    <div class="entry">
-      <div class="entry-header">
-        <span class="entry-title">Punjab Information Technology Board (PITB) — Intern</span>
-        <span class="entry-date">July 2023 – Aug 2023</span>
-      </div>
-      <ul>
-        <li>Optimised e-stamping digital infrastructure by enhancing front-end interfaces, contributing to a 20% improvement in processing efficiency for large-scale government deployment.</li>
-      </ul>
-    </div>
-  </section>
+  <h4>Urdu News Article Classification</h4>
+  <div class="meta"><strong>Researcher &amp; Developer</strong></div>
+  <div class="meta-date">Sept 2024–Dec 2024</div>
+  <ul>
+    <li>Addressed the scarcity of NLP resources for Urdu by curating a custom dataset via web scraping and implementing specialised right-to-left text preprocessing.</li>
+    <li>Achieved 96.4% accuracy with Neural Networks and Naive Bayes through rigorous feature engineering and hyperparameter tuning.</li>
+  </ul>
 
-  <!-- Projects -->
-  <section>
-    <h2 class="section-title">Projects</h2>
-    <div class="projects-grid">
+  <h3>Experience</h3>
 
-      <div class="project-card">
-        <div class="project-card-header">
-          <h3>AI Chatbot on Pakistan's Legal System</h3>
-          <span class="date">Sept 2025 – Present</span>
-        </div>
-        <p>Senior Year Project — intelligent platform helping users navigate Pakistan's complex legal framework without legal expertise.</p>
-        <ul>
-          <li>Implemented Graph-RAG using LangGraph and Neo4j, distinguishing statutes from case law for accurate legal reasoning and citations.</li>
-          <li>Integrated STRIDE threat modelling and SonarQube for continuous vulnerability detection across a FastAPI + MERN stack.</li>
-        </ul>
-        <div class="tag-row">
-          <span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">Neo4j</span>
-          <span class="tag">FastAPI</span><span class="tag">MERN</span><span class="tag">STRIDE</span>
-        </div>
-      </div>
+  <h4>Lahore University of Management Sciences (LUMS)</h4>
+  <div class="meta"><strong>Teaching Assistant — Calculus I</strong></div>
+  <div class="meta-date">Sept 2025–Dec 2025</div>
+  <ul>
+    <li>Supported 400 students by conducting weekly office hours to clarify complex calculus concepts and provide personalised academic guidance.</li>
+    <li>Designed and refined problem sets and assessments based on student feedback, contributing to a 30% improvement in average exam scores throughout the semester.</li>
+  </ul>
 
-      <div class="project-card">
-        <div class="project-card-header">
-          <h3>MediBot — Intelligent Medical Chatbot</h3>
-          <span class="date">Sept 2025 – Dec 2025</span>
-        </div>
-        <p>Graph-RAG chatbot combatting online medical misinformation using verified clinical data.</p>
-        <ul>
-          <li>Achieved 91% diagnostic accuracy via a hybrid Dense Vector + TF-IDF retrieval pipeline and Teacher-Student training.</li>
-          <li>Fine-tuned BERT on medical QA corpora and grounded all responses in Neo4j knowledge graph.</li>
-        </ul>
-        <div class="tag-row">
-          <span class="tag">BERT</span><span class="tag">Neo4j</span><span class="tag">TF-IDF</span>
-          <span class="tag">Graph-RAG</span><span class="tag">PyTorch</span>
-        </div>
-      </div>
+  <h4>Punjab Information Technology Board (PITB)</h4>
+  <div class="meta"><strong>Software Intern</strong></div>
+  <div class="meta-date">July 2023–Aug 2023</div>
+  <ul>
+    <li>Optimised the e-stamping digital infrastructure by enhancing front-end interfaces, contributing to a 20% improvement in processing efficiency for large-scale government deployment.</li>
+  </ul>
 
-      <div class="project-card">
-        <div class="project-card-header">
-          <h3>Flight Route Risk Model &amp; Crash Prediction</h3>
-          <span class="date">Jan 2025 – May 2025</span>
-        </div>
-        <p>Dual-model safety system for aviation risk quantification and crash cause classification.</p>
-        <ul>
-          <li>Linear Regression for route risk scoring (0–1 scale); Logistic Regression for multi-label crash cause classification (AUC &gt; 0.94).</li>
-          <li>TF-IDF + bi-gram features for high-precision accident cause detection from incident reports.</li>
-        </ul>
-        <div class="tag-row">
-          <span class="tag">ML</span><span class="tag">TF-IDF</span><span class="tag">Logistic Regression</span>
-          <span class="tag">Python</span>
-        </div>
-      </div>
+  <h3>Education</h3>
 
-      <div class="project-card">
-        <div class="project-card-header">
-          <h3>UniTrade LUMS — Marketplace App</h3>
-          <span class="date">Jan 2025 – May 2025</span>
-        </div>
-        <p>Peer-to-peer marketplace platform for LUMS students and faculty.</p>
-        <ul>
-          <li>Integrated computer vision + NLP to auto-generate product descriptions from uploaded images and titles.</li>
-          <li>Deployed full-stack MERN app on Vercel with real-time WebSocket chat.</li>
-        </ul>
-        <div class="tag-row">
-          <span class="tag">MERN</span><span class="tag">Computer Vision</span><span class="tag">NLP</span>
-          <span class="tag">WebSocket</span><span class="tag">Vercel</span>
-        </div>
-      </div>
+  <h4>Lahore University of Management Sciences (LUMS)</h4>
+  <div class="meta"><strong>Bachelor of Science in Computer Science</strong></div>
+  <div class="meta-date">Sept 2022–Present</div>
 
-      <div class="project-card">
-        <div class="project-card-header">
-          <h3>Urdu News Article Classification</h3>
-          <span class="date">Sept 2024 – Dec 2024</span>
-        </div>
-        <p>Multi-class NLP classifier addressing the scarcity of Urdu language AI resources.</p>
-        <ul>
-          <li>Curated a custom dataset via web scraping with specialised right-to-left text preprocessing.</li>
-          <li>Achieved 96.4% accuracy with Neural Networks + Naive Bayes through rigorous feature engineering.</li>
-        </ul>
-        <div class="tag-row">
-          <span class="tag">NLP</span><span class="tag">Neural Networks</span><span class="tag">Naive Bayes</span>
-          <span class="tag">Python</span><span class="tag">Urdu</span>
-        </div>
-      </div>
+  <h4>Beaconhouse School System</h4>
+  <div class="meta"><strong>A-Level &amp; O-Level</strong></div>
+  <div class="meta-date">2022</div>
+  <ul>
+    <li>A-Level: 3A* 1a (AS) &nbsp;|&nbsp; O-Level: 6A* 2A</li>
+    <li>100% Merit Scholarship and Gold Medals</li>
+  </ul>
 
-    </div>
-  </section>
+  <h3>Technical Skills</h3>
+  <ul class="skills-list">
+    <li><strong>Languages:</strong> Python, JavaScript, TypeScript, Java, C/C++, SQL, Solidity, HTML</li>
+    <li><strong>ML / AI:</strong> PyTorch, TensorFlow, LangChain, LangGraph, Hugging Face, BERT, RAG, CLIP</li>
+    <li><strong>Frameworks &amp; Libraries:</strong> React, Node.js, Express.js, FastAPI</li>
+    <li><strong>Tools &amp; Databases:</strong> Neo4j, MongoDB, Docker, Git, SonarQube, STRIDE</li>
+  </ul>
 
-  <!-- Skills -->
-  <section>
-    <h2 class="section-title">Skills</h2>
-    <table class="skills-table">
-      <tr>
-        <td>Languages</td>
-        <td>
-          <div class="skill-pills">
-            <span class="pill">Python</span><span class="pill">JavaScript</span>
-            <span class="pill">TypeScript</span><span class="pill">Java</span>
-            <span class="pill">C/C++</span><span class="pill">SQL</span>
-            <span class="pill">Solidity</span><span class="pill">HTML</span>
-          </div>
-        </td>
-      </tr>
-      <tr>
-        <td>ML / AI</td>
-        <td>
-          <div class="skill-pills">
-            <span class="pill">PyTorch</span><span class="pill">TensorFlow</span>
-            <span class="pill">LangChain</span><span class="pill">LangGraph</span>
-            <span class="pill">Hugging Face</span><span class="pill">BERT</span>
-            <span class="pill">RAG</span><span class="pill">CLIP</span>
-          </div>
-        </td>
-      </tr>
-      <tr>
-        <td>Frameworks</td>
-        <td>
-          <div class="skill-pills">
-            <span class="pill">React</span><span class="pill">Node.js</span>
-            <span class="pill">Express.js</span><span class="pill">FastAPI</span>
-          </div>
-        </td>
-      </tr>
-      <tr>
-        <td>Tools &amp; DBs</td>
-        <td>
-          <div class="skill-pills">
-            <span class="pill">Neo4j</span><span class="pill">MongoDB</span>
-            <span class="pill">Docker</span><span class="pill">Git</span>
-            <span class="pill">SonarQube</span><span class="pill">STRIDE</span>
-          </div>
-        </td>
-      </tr>
-    </table>
-  </section>
+  <h3>Achievements &amp; Awards</h3>
+  <ul>
+    <li>100% Merit Scholarship — Beaconhouse School System</li>
+    <li>Gold Medals for outstanding academic performance at A-Level and O-Level</li>
+    <li>3A* 1a at A-Level &nbsp;|&nbsp; 6A* 2A at O-Level</li>
+  </ul>
 
-  <!-- Activities -->
-  <section>
-    <h2 class="section-title">Co-Curricular</h2>
-    <div class="entry">
-      <div class="entry-header">
-        <span class="entry-title">LUMS E-Gaming Society — Logistics Team Lead</span>
-        <span class="entry-date">Sept 2024 – May 2025</span>
-      </div>
-      <ul>
-        <li>Organised and managed two major gaming events — The LUMS Cup '24 and the eSports Fest 2025, coordinating logistics, participant registration, and event execution.</li>
-      </ul>
-    </div>
-  </section>
+  <h3>Co-Curricular</h3>
 
-</div>
+  <h4>LUMS E-Gaming Society</h4>
+  <div class="meta"><strong>Logistics Team Lead</strong></div>
+  <div class="meta-date">Sept 2024–May 2025</div>
+  <ul>
+    <li>Organised and managed two major campus gaming events — The LUMS Cup '24 and eSports Fest 2025, coordinating logistics, participant registration, and event execution.</li>
+  </ul>
 
-<footer>
-  Shahmir Faheem Mufti &nbsp;·&nbsp; Lahore, Pakistan &nbsp;·&nbsp;
-  <a href="mailto:shahmirmufti707@gmail.com">shahmirmufti707@gmail.com</a>
-</footer>
+  <footer>
+    Shahmir Faheem Mufti — <a href="mailto:shahmirmufti707@gmail.com">shahmirmufti707@gmail.com</a>
+  </footer>
 
 </body>
 </html>
